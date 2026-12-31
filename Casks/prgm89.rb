@@ -8,7 +8,7 @@ cask "prgm89" do
   desc "Native macOS Dock wrapper for the Prgm89 TI-89 (68k) TI-BASIC player"
   homepage "https://github.com/blink9cd/prgm89"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Prgm89.app"
 
